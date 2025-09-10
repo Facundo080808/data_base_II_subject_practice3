@@ -35,3 +35,7 @@ El análisis muestra que:
 - **Argentina** tuvo una participación destacada durante la pandemia.  
 - **Estados Unidos** es el país dominante en volumen de estrenos.  
 - **2018** fue un año récord de producción para Netflix.  
+
+## Miembros del grupo
+- **Arturo Facundo Cortez**
+- **Thiago Samiel Nieva Corbalan**
